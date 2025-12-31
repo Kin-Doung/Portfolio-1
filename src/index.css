@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-lg;
+  }
+  
+  .skill-bar {
+    @apply h-2 bg-gray-200 rounded-full overflow-hidden;
+  }
+  
+  .skill-progress {
+    @apply h-full rounded-full transition-all duration-1000 ease-out;
+  }
+  
+  .section-title {
+    @apply text-3xl font-bold mb-8 text-center text-gray-800 relative;
+  }
+  
+  .section-title::after {
+    content: '';
+    @apply absolute left-1/2 transform -translate-x-1/2 bottom-0 w-16 h-1 bg-blue-500 rounded-full;
+  }
+}
